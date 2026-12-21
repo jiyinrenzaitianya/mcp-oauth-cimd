@@ -1,0 +1,10 @@
+{
+  "client_id": "https://jiyinrenzaitianya.github.io/mcp-oauth-cimd/dsh-undermind-client.json",
+  "client_name": "DSH Tianyake",
+  "application_type": "native",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "code_challenge_methods_supported": ["S256"],
+  "token_endpoint_auth_method": "none",
+  "redirect_uris": ["http://127.0.0.1:27896/oauth/callback"]
+}
